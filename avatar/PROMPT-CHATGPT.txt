@@ -1,0 +1,10 @@
+The first image I attached is a photo of me. The second image is a cartoon character. Draw me as a flat 2D cartoon character, in exactly the drawing style and the framing of the second image.
+
+Who I am comes only from my photo: face shape, skin tone, hair (shape, length, colour, parting side), eyebrows, eye colour, facial hair, glasses, jewellery, and the top I wear with its colour. Take nothing of who the cartoon is: not his green sunglasses, not his red t-shirt, not his swept brown hair, not his mustache.
+
+Style, copied from the cartoon: very simple, clean, rounded vector shapes; flat fills with one soft darker shade step; thin dark lines only on the brows, nose and mouth; no outer outline, no gradients, no texture, no hair strands, no realism. Cute cartoon proportions: a big rounded head (wider cheeks, soft rounded jaw), a small neck, the head about as wide as 55% of the shoulders. Simple C-shaped ears, the nose one small curve, the mouth a simple shape. No logos, no text, no brand marks anywhere.
+
+Framing (important), exactly like the cartoon: the character is SMALL in the canvas. A bust seen from the front, cut flat by the bottom edge of the image. The top of the hair is at 35% of the canvas height; the chin is at about 62%; the head is only about 36% of the canvas width; the shoulders fill the bottom. Large empty space above the head. Arms down at the sides, hands not visible. Friendly neutral expression, mouth closed, soft smile.
+
+Keep every colour of my clothes exactly as in my photo.
+Background: one solid flat pure magenta #FF00FF filling the whole canvas. No shadow, no text, no border. A tall portrait image, 2:3.
