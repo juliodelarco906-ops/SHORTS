@@ -1,0 +1,54 @@
+# Scroll infinito (Ni Idea). Voice: Marcos v3, atempo 1.14, pauses 0.22 s.
+== hook | ground: dark
+Abres *TikTok* / un minuto,
+y se te va / una *hora.*
+No es falta / de *voluntad,*
+está *diseñado* así.
+== parar | ground: light
+¿Cómo se diseña algo
+para que no puedas *parar?*
+Quitándote el momento
+de *parar.*
+== cama | ground: dark
+Imagina que estás / en la *cama.*
+Un vídeo *más,*
+y a *dormir.*
+== paginas | ground: light
+Antes, las páginas / se *acababan.*
+Llegabas *abajo,*
+había un botón de *página siguiente,*
+y ese botón / era una *pausa*
+para *decidir* / si seguías.
+== raskin | ground: dark
+En *2006,*
+un diseñador, / Aza *Raskin,*
+inventó el scroll *infinito.*
+Al llegar abajo,
+aparece más / contenido *solo.*
+Sin *final,*
+no hay momento / de decidir.
+== tragaperras | ground: light
+Y encima no sabes
+si el siguiente vídeo
+será *aburrido,*
+o el *mejor* de hoy.
+Esa duda es lo que engancha
+de una *tragaperras,*
+un *premio* / que llega a veces,
+sin saber *cuándo.*
+== limite | ground: dark
+Hoy, Raskin dice
+que se *arrepiente*
+de lo que creó.
+Por eso funciona / ponerte
+un *límite* de tiempo
+en la app,
+vuelve a aparecer / el *final.*
+== close | ground: light
+Así que no te falta
+fuerza de *voluntad.*
+Te quitaron / el *final.*
+💬 *Comenta* cuántas horas
+de *pantalla* / llevas hoy,
+y mándaselo a quien dice
+un vídeo más / y me *duermo.*

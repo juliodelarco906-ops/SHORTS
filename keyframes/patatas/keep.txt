@@ -1,0 +1,1 @@
+y en casa:0.5,Y no es que:0.5,es física:0.6,¿Qué les:0.5,Que se mojan:0.85,Imagina que:0.5,Una patata:0.5,Por dentro, puré:0.45,Mientras está:0.5,Pero cuando:0.5,La costra se:0.6,y se ablanda:0.45,Y dentro:0.5,Por eso el truco:0.5,y vuelven a crujir:0.45,Así que tus:0.6,Se empaparon:0.7,Comenta qué:0.75

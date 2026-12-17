@@ -1,0 +1,1 @@
+No estás:0.65,¿Entonces qué:0.5,Nada. Te:0.85,Te lo ha:0.55,Imagina que:0.5,Tu piel:0.5,Casi todas:0.45,Pero si:0.5,Ante la duda:0.45,Así que un simple:0.6,En un estudio:0.5,casi 9:0.5,De media:0.45,Cuanto más:0.5,más te pasa:0.45,Por eso ayuda:0.5,la excusa:0.45,Así que no te ha:0.6,Tu cerebro tenía:0.6,que se lo ha:0.45,Comenta si:0.75

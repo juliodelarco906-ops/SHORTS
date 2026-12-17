@@ -56,3 +56,72 @@ curiosidades, datos curiosos, sabías que, por qué, ciencia, tecnología, expli
   ```
 - **Comentario fijado:** `¿A qué % lo desenchufas tú? Yo al 80 🔋👇`
 - En TikTok e Instagram, el mismo texto en el pie del vídeo. En TikTok, cambia `#shorts` por `#fyp`.
+
+## Viernes 18 de diciembre: horario (hora de España)
+
+Mismo vídeo a la misma hora en TikTok, Instagram Reels y YouTube Shorts. Deja al menos 2,5 h entre uno y otro para que cada vídeo tenga su empujón inicial sin competir con el anterior.
+
+| Hora | Vídeo |
+|---|---|
+| 13:30 | Patatas blandas (hora de comer, la gente pide a domicilio) |
+| 16:30 | Vibración fantasma (salida de clase, móvil en mano) |
+| 19:00 | Palomitas (plan de viernes, cine) |
+| 21:30 | Scroll infinito (el pico de la noche) |
+| 23:15 | Sueño adolescente (justo cuando no se pueden dormir) |
+
+Durante la primera hora de cada vídeo, contesta a todos los comentarios.
+
+### Vídeo 2: palomitas
+- **Título:** El cine NO gana dinero con tu entrada 🍿
+- **Descripción:**
+  ```
+  Se lo gana con las palomitas. De cada euro, unos 80 céntimos se quedan en el cine.
+  ¿Cuánto pagaste tú la última vez? 👇
+
+  #curiosidades #cine #palomitas #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿Cuánto pagaste por las últimas palomitas? 🍿👇`
+
+### Vídeo 3: scroll infinito
+- **Título:** No es falta de voluntad: TikTok está diseñado para que no pares 📱
+- **Descripción:**
+  ```
+  El scroll infinito te quita el momento de parar. Hasta su inventor se arrepiente.
+  ¿Cuántas horas de pantalla llevas hoy? 👇
+
+  #curiosidades #tiktok #scroll #sabiasque #shorts
+  ```
+- **Comentario fijado:** `Sé sincero: ¿cuántas horas de pantalla llevas hoy? 📱👇`
+
+### Vídeo 4: sueño adolescente
+- **Título:** Si no puedes dormirte antes de la una, NO eres vago 😴
+- **Descripción:**
+  ```
+  Tu cerebro adolescente va con el reloj atrasado, y el instituto no.
+  ¿A qué hora te dormiste ayer? 👇
+
+  #curiosidades #sueño #insomnio #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿A qué hora te dormiste ayer? 😴👇`
+
+### Vídeo 5: vibración fantasma
+- **Título:** ¿Te ha vibrado el móvil y no tenías NADA? 📳
+- **Descripción:**
+  ```
+  No estás loco: le pasa a casi 9 de cada 10. Te lo inventa tu cerebro.
+  ¿Te ha pasado hoy? 👇
+
+  #curiosidades #movil #cerebro #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿Cuántas veces te ha pasado hoy? 📳👇`
+
+### Vídeo 6: patatas blandas
+- **Título:** Por qué las patatas del McDonald's llegan BLANDAS a casa 🍟
+- **Descripción:**
+  ```
+  No son malas, es física: se mojan desde dentro.
+  ¿Qué comida te llega peor a domicilio? 👇
+
+  #curiosidades #mcdonalds #comida #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿Qué comida te llega peor a domicilio? 🍟👇`
