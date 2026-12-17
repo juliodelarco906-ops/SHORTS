@@ -47,7 +47,7 @@ Mismos canales, mismo tema, 25 veces más visitas. La diferencia nunca fue la an
   > Cosas que no tenías ni idea. Historias reales que no te esperas. Una cada día a las 21:30, en un minuto.
 - **Foto de perfil:** un signo de interrogación dorado sobre fondo negro.
 - **Banner:** "¿A que no tenías ni idea?" en blanco sobre negro.
-- **Voz:** "David Martin" de tu ElevenLabs (español de España, profesional), modelo multilingüe v2, acelerada un 25 % al montar.
+- **Voz:** "Marcos" (voz pública de ElevenLabs, eEyWolF7iBpMA65GbtAm), modelo multilingüe v2, velocidad 1,08.
 - **Estilo:** fondo casi negro, cosas reales con detalle, un solo acento dorado, subtítulos blancos arriba con la palabra clave resaltada.
 
 ## Calendario de publicación

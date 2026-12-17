@@ -19,4 +19,4 @@ Lee `CANAL.md` (el método y el estilo) y mira un guion de `shorts/0*.md` como e
 `shorts/NN-tema.md` con: título (<50 caracteres), "Las 3 pruebas", "Locución" (números escritos en letra), "Plan visual" (estilo Keyframes: cosas reales, un acento dorado, subtítulo arriba, el final vuelve a la primera imagen), "Datos (verificados)" con fuentes, y "Publicación" (descripción, comentario fijado, portada).
 
 ## Locución
-ElevenLabs, voz "David Martin" (Nh2zY9kknu6z4pZy6FhD), modelo eleven_multilingual_v2, y después acelerar con `ffmpeg -filter:a atempo=1.25`. Guarda en `shorts/audio/NN-tema.mp3`.
+ElevenLabs, voz "Marcos" (eEyWolF7iBpMA65GbtAm), modelo eleven_multilingual_v2, voice_settings.speed 1.08. Guarda en `shorts/audio/NN-tema.mp3`.
