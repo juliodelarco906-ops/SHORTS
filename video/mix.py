@@ -19,7 +19,7 @@ for i, t in enumerate(whoosh):
 for i, t in enumerate(hits):
     ins += ["-i", S+"sfx_hit.mp3"]; n = len(ins)//2 - 1
     parts.append(f"[{n}:a]adelay={int(t*1000)}|{int(t*1000)},volume=0.55[h{i}]"); labels.append(f"[h{i}]")
-parts.append("[1:a]volume=0.8[bed]")
-parts.append(f"[0:a][bed]{''.join(labels)}amix=inputs={2+len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
+parts.append("[0:a]asplit=2[v0][vk]"); parts.append("[1:a][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[bed]")
+parts.append(f"[v0][bed]{''.join(labels)}amix=inputs={2+len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
 cmd = ["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "out/onoda_final.mp4"]
 subprocess.run(cmd, check=True); print("mixed")
