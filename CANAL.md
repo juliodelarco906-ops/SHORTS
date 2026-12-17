@@ -1,6 +1,6 @@
 # Ni Idea
 
-**Cosas que no tenías ni idea. Una cada día, en menos de un minuto.**
+**Historias reales de las que no tenías ni idea. Una cada día, en un minuto.**
 
 Canal generalista de shorts: historia, cuerpo humano, dinero, animales, tecnología… Da igual el tema. Lo que manda es que el dato pegue.
 
@@ -17,21 +17,26 @@ El ZIP es un kit que hace shorts explicativos con código (Remotion), voz de Ele
 | El final repite la primera imagen, ya explicada | Invita a repetir el vídeo: más retención y más loop |
 | Cierre: "mándaselo a alguien que…" | Los envíos por privado pesan mucho en el algoritmo de Shorts |
 
-**Lo que cambio para un canal generalista en español:**
-- **Duración de 40 a 60 s.** En Shorts, mucha retención en un vídeo corto rinde más que un vídeo largo visto a medias.
-- **El dato tiene que funcionar en una frase.** Si el gancho no se entiende leído en silencio en 2 segundos, el tema no vale, por bueno que sea.
-- **Temas variados, misma marca:** mismo fondo oscuro, mismo dorado, misma voz y el mismo cierre. El espectador reconoce el canal aunque cambie el tema.
-- **Medir y repetir.** Al décimo vídeo, el canal deja de ser generalista sin quererlo: el tema que mejor funcione dice qué hacer más.
+**Lo que cambio para un canal generalista:** historias, no datos. Ver el método.
 
-## Qué hace que un dato pegue
+## El método (del vídeo de referencia: 750 shorts de 22 canales)
 
-1. **No te lo crees** (Cleopatra más cerca de la Luna que de las pirámides).
-2. **Te pasa a ti, ahora** ("ahora mismo eres más bajo que esta mañana").
-3. **Te están engañando** (el 9,99).
-4. **Parece de otro planeta** (el pulpo).
-5. **Lo usas cada día y no sabes cómo funciona** (el GPS).
+Mismos canales, mismo tema, 25 veces más visitas. La diferencia nunca fue la animación: fue **cuándo te dan la respuesta**.
 
-Cada short del calendario es de un tipo distinto. Así sabremos pronto cuál funciona mejor.
+1. **La primera frase abre una pregunta.** Empieza en el momento más raro de la historia: alguien haciendo algo que no se entiende. Nunca un dato ("El soldado más joven tenía 6 años": deslizas), nunca "Hola, chicos" ni "¿Sabías que…?".
+2. **La respuesta va al final**, en el último tramo. Si respondes algo antes, que ya haya otra pregunta abierta más gorda. Se escribe al revés: primero la última frase, luego la primera, luego lo de en medio.
+3. **Algo nuevo cada 10 o 15 segundos** que complique las cosas. Lo que está en juego, claro hacia el segundo 8. Y cuando parece que se acaba, una última puerta. Si no encuentras 3 o 4 giros, la historia no da para un short: busca otra.
+
+**Pruebas antes de publicar:**
+- Escucha solo la primera frase. ¿Te deja con una pregunta?
+- Cronómetro: ¿en qué segundo se responde la pregunta del principio? Tiene que ser en el último 10 %.
+- ¿Hay algún tramo de más de 20 segundos sin nada nuevo? Ahí se va la gente.
+
+**Keyframes + método:** del kit me quedo con el estilo visual (cosas reales, un acento dorado, subtítulo arriba, el final que vuelve a la primera imagen). Del vídeo, la estructura. Donde chocan, manda el vídeo: Keyframes da la respuesta en el segundo 8 a 10, y aquí va al final.
+
+**Monetización:** YouTube pide 1.000 suscriptores y 10 millones de visitas de shorts en 90 días. Con shorts de 5.000 visitas no se llega: se llega cuando, de vez en cuando, uno revienta. El vídeo dice que el listón sube a 20 millones el 1 de febrero; no lo he podido comprobar.
+
+**La competencia:** muchos canales grandes de historia en inglés se doblan a 20 idiomas, español incluido. Tu ventaja no es el idioma, es contar mejor la historia.
 
 ## El canal
 
@@ -39,7 +44,7 @@ Cada short del calendario es de un tipo distinto. Así sabremos pronto cuál fun
 - **Handle:** @niidea (compruébalo en YouTube; si está cogido: @niidea.shorts o @nitenianiidea)
 - **Otras opciones de nombre:** Dato Bomba · Eso No Lo Sabías · Cero Magia
 - **Descripción:**
-  > Cosas que no tenías ni idea. Historia, cuerpo, dinero, animales, tecnología. Un dato cada día a las 21:30, explicado en menos de un minuto.
+  > Cosas que no tenías ni idea. Historias reales que no te esperas. Una cada día a las 21:30, en un minuto.
 - **Foto de perfil:** un signo de interrogación dorado sobre fondo negro.
 - **Banner:** "¿A que no tenías ni idea?" en blanco sobre negro.
 - **Voz:** "David Martin" de tu ElevenLabs (español de España, profesional), modelo multilingüe v2, acelerada un 25 % al montar.
@@ -47,15 +52,17 @@ Cada short del calendario es de un tipo distinto. Así sabremos pronto cuál fun
 
 ## Calendario de publicación
 
-| Día | Hora | Short | Tipo |
+| Día | Hora | Short | Tema |
 |---|---|---|---|
-| Hoy, 17 dic | 21:30 | 01. Cleopatra está más cerca de la Luna que de las pirámides | No te lo crees |
-| 18 dic | 21:30 | 02. Ahora mismo eres más bajo que esta mañana | Te pasa a ti |
-| 19 dic | 21:30 | 03. El 9,99 no es para ahorrarte un céntimo | Te engañan |
-| 20 dic | 21:30 | 04. El pulpo tiene 3 corazones y sangre azul | Otro planeta |
-| 21 dic | 21:30 | 05. Tu GPS no envía nada, solo escucha | Lo usas cada día |
+| Hoy, 17 dic | 21:30 | 01. Siguió luchando 29 años en una guerra que ya había acabado (Onoda) | Historia |
+| 18 dic | 21:30 | 02. Este avión derribado es la razón de que tengas GPS (KAL 007) | Historia + tecnología |
+| 19 dic | 21:30 | 03. Le cayeron 7 rayos. A él solo (Roy Sullivan) | Increíble pero cierto |
+| 20 dic | 21:30 | 04. Un tanque vacío, un rastro de agua y un desagüe (Inky el pulpo) | Animales |
+| 21 dic | 21:30 | 05. El Titanic se hundía y él se fue a beber whisky (Charles Joughin) | Historia |
 
-En `shorts/reserva/` hay 4 guiones más, con su locución, para cuando haga falta: el QR que funciona roto, la tarjeta sin batería, el microondas que no calienta el plato y el muelle que hay dentro de tu móvil.
+Cada guion lleva sus 3 pruebas pasadas: la pregunta de la primera frase, el segundo en que se responde y dónde caen los giros.
+
+En `shorts/reserva/` quedan 9 guiones anteriores con su locución. Son de formato "dato" (la respuesta en la primera frase): según el método, rendirían menos. Antes de usarlos, hay que reescribirlos como historia con la respuesta al final.
 
 21:30 es buena hora para España (pico de la noche) y coincide con la tarde en Latinoamérica (14:30 a 17:30). Publica siempre a la misma hora: la constancia cuenta.
 
@@ -63,13 +70,14 @@ En `shorts/reserva/` hay 4 guiones más, con su locución, para cuando haga falt
 
 1. Título de menos de 50 caracteres, con la frase del gancho.
 2. Descripción: 1 frase + 3 hashtags.
-3. Durante la primera hora, contesta a cada comentario. Fija un comentario con una pregunta.
-4. A las 48 h mira la **retención** en YouTube Studio: si cae antes del segundo 3, el problema es el gancho. Si cae a mitad, es el ritmo.
+3. Pasa las 3 pruebas del método antes de subirlo.
+4. Durante la primera hora, contesta a cada comentario. Fija un comentario con una pregunta.
+5. A las 48 h mira la **retención** en YouTube Studio: si cae antes del segundo 3, el problema es el gancho. Si cae a mitad, es el ritmo.
 
 ## Cómo producir cada vídeo con Keyframes
 
 En tu ordenador, con el pack ya instalado (lee su SETUP.md), pega en tu agente:
 
-> /full-visual Haz este reel en español con la voz "David Martin" de ElevenLabs. El guion aprobado está en shorts/0X-....md. Formato 9:16, 40-60 s.
+> /full-visual Haz este reel en español con la voz "David Martin" de ElevenLabs. El guion aprobado está en shorts/0X-....md. Formato 9:16, 50-75 s. La respuesta va al final: no la adelantes en pantalla.
 
 El kit pide aprobar el guion: ya lo está. Las locuciones generadas están en `shorts/audio/`.
