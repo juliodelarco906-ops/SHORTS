@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#101010;font-family:Figtree,sans-serif;color:#fff}
+.ground{position:absolute;inset:0;background:#101010;
+ background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);}
+.sel{position:relative;display:inline-block;padding:0 .12em;background:rgba(46,122,234,.18);outline:var(--s) solid #2E7AEA}
+.sel:before,.sel:after{content:"";position:absolute;width:var(--h);height:var(--h);border-radius:50%;background:#2E7AEA}
+.sel:before{left:calc(var(--h)/-2 - var(--s)/2);top:calc(var(--h)/-2 - var(--s)/2)}
+.sel:after{right:calc(var(--h)/-2 - var(--s)/2);bottom:calc(var(--h)/-2 - var(--s)/2)}
+.dim{color:#6B6B6B;font-weight:600}
+.glow{position:absolute;border-radius:50%;filter:blur(120px)}
+</style></head><body>
+<div id="pfp" style="position:relative;width:800px;height:800px;overflow:hidden">
+ <div class="ground" style="background-size:60px 60px"></div>
+ <div class="glow" style="width:500px;height:500px;left:150px;top:200px;background:rgba(46,122,234,.22)"></div>
+ <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1">
+  <div class="dim" style="font-size:150px;margin-bottom:34px">ni</div>
+  <div style="font-size:210px;font-weight:900;--s:10px;--h:44px"><span class="sel">idea</span></div>
+ </div>
+</div>
+<div id="banner" style="position:relative;width:2560px;height:1440px;overflow:hidden;margin-top:20px">
+ <div class="ground" style="background-size:80px 80px"></div>
+ <div class="glow" style="width:1400px;height:500px;left:580px;top:470px;background:rgba(46,122,234,.20)"></div>
+ <div class="glow" style="width:500px;height:300px;left:1700px;top:600px;background:rgba(52,199,89,.10)"></div>
+ <div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div style="font-size:96px;font-weight:800;line-height:1.15;--s:6px;--h:26px"><span class="dim">Cosas de todos los días</span><br>que nadie te <span class="sel">explicó</span></div>
+  <div style="margin-top:44px;font-size:44px;font-weight:600;color:#cfcfcf;letter-spacing:.02em">Ni Idea · un vídeo nuevo cada día</div>
+ </div>
+</div>
+<div id="wm" style="position:relative;width:300px;height:300px;overflow:hidden;margin-top:20px;border-radius:50%">
+ <div class="ground"></div>
+ <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:92px;font-weight:900;--s:5px;--h:22px"><span class="sel">idea</span></div>
+</div>
+</body></html>
