@@ -1,4 +1,4 @@
-# 05. Cómo sabe tu móvil que está boca abajo
+# Cómo sabe tu móvil que está boca abajo
 
 **Título YouTube:** Tu móvil tiene un muelle dentro
 **Forma:** identidad secreta · **Duración:** ~50 s

@@ -1,4 +1,4 @@
-# 02. El QR que funciona roto
+# El QR que funciona roto
 
 **Título YouTube:** Puedes romper un QR y sigue funcionando
 **Forma:** mecanismo cotidiano · **Duración:** ~50 s

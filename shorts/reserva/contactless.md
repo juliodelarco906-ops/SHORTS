@@ -1,4 +1,4 @@
-# 03. Tu tarjeta no tiene batería
+# Tu tarjeta no tiene batería
 
 **Título YouTube:** Tu tarjeta contactless no tiene batería
 **Forma:** mecanismo cotidiano · **Duración:** ~50 s

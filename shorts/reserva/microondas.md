@@ -1,4 +1,4 @@
-# 04. El microondas no calienta el plato
+# El microondas no calienta el plato
 
 **Título YouTube:** El microondas no calienta tu plato
 **Forma:** la creencia al revés · **Duración:** ~50 s

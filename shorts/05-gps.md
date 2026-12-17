@@ -1,4 +1,4 @@
-# 01. Tu móvil no habla con los satélites (HOY 21:30)
+# 05. Tu móvil no habla con los satélites
 
 **Título YouTube:** Tu GPS no envía nada. Solo escucha.
 **Forma:** mecanismo cotidiano · **Duración:** ~55 s
