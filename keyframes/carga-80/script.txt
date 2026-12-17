@@ -1,0 +1,21 @@
+Tu móvil carga del 0 al 80 % volando, y del 80 al 100 va lentísimo. Y no es un fallo, lo hace a propósito.
+
+¿Por qué frena justo ahí?
+
+Porque llenar una batería es como llenar un vaso hasta el borde: el final se hace despacio para no derramar.
+
+Imagina que enchufas el móvil antes de salir de casa y lo miras cada cinco minutos.
+
+Cargar la batería es mover iones de litio de un lado a otro, como gente entrando en un vagón de metro. Al principio el vagón está vacío, así que el cargador empuja con toda la corriente que puede y entran a toda velocidad.
+
+Pero cuanto más se llena, más cuesta colocar cada ion nuevo, y la tensión de la batería sube. Cuando llega a su límite, unos 4,2 voltios, si el cargador siguiera empujando igual, la batería se calentaría y se estropearía.
+
+Así que el cargador cambia de modo. Deja la tensión fija y va bajando la corriente poco a poco, para que los últimos iones encuentren sitio sin forzar. Por eso el último tramo va tan lento.
+
+Y hay un segundo truco. Tu móvil aprende a qué hora te levantas. Si lo dejas cargando de noche, se queda en el 80 % y solo termina un rato antes de que te despiertes, porque pasar horas al 100 % desgasta la batería.
+
+Por eso muchos móviles te dejan limitar la carga al 80 % en los ajustes, y la batería te aguanta más años.
+
+Así que tu móvil no se cansa al llegar al 80. Frena para cuidar tu batería.
+
+Comenta a qué porcentaje lo desenchufas tú, y mándaselo a quien deja el móvil enchufado toda la noche.
