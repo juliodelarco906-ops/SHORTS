@@ -1,4 +1,4 @@
-# 03. El truco del 9,99
+# El truco del 9,99
 
 **Título YouTube:** El 9,99 no es para ahorrarte un céntimo
 **Tema:** dinero y psicología · **Forma:** secreto que te afecta · **Duración:** ~45 s

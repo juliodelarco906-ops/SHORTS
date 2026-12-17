@@ -1,4 +1,4 @@
-# 02. Esta noche eres más bajo
+# Esta noche eres más bajo
 
 **Título YouTube:** Ahora mismo eres más bajo que esta mañana
 **Tema:** cuerpo humano · **Forma:** prueba que puedes hacer · **Duración:** ~45 s

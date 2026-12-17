@@ -1,4 +1,4 @@
-# 04. El pulpo es un alien
+# El pulpo es un alien
 
 **Título YouTube:** El pulpo tiene 3 corazones y sangre azul
 **Tema:** animales · **Forma:** dato imposible, uno detrás de otro · **Duración:** ~50 s

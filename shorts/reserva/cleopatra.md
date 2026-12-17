@@ -1,4 +1,4 @@
-# 01. Cleopatra y la Luna (HOY 21:30)
+# Cleopatra y la Luna
 
 **Título YouTube:** Cleopatra está más cerca de la Luna que de las pirámides
 **Tema:** historia · **Forma:** la creencia al revés · **Duración:** ~50 s
