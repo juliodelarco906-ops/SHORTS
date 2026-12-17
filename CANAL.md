@@ -2,7 +2,7 @@
 
 **Historias reales de las que no tenías ni idea. Una cada día, en un minuto.**
 
-Canal generalista de shorts: historia, cuerpo humano, dinero, animales, tecnología… Da igual el tema. Lo que manda es que el dato pegue.
+Canal generalista de shorts: historia, animales, tecnología, sucesos… Da igual el tema. Lo que manda es que la historia enganche.
 
 ## Análisis del pack (Keyframes 0.2.14)
 
