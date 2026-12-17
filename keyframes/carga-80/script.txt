@@ -12,7 +12,7 @@ Pero cuanto más se llena, más cuesta colocar cada ion nuevo, y la tensión de 
 
 Así que el cargador cambia de modo. Deja la tensión fija y va bajando la corriente poco a poco, para que los últimos iones encuentren sitio sin forzar. Por eso el último tramo va tan lento.
 
-Y hay un segundo truco. Tu móvil aprende a qué hora te levantas. Si lo dejas cargando de noche, se queda en el 80 % y solo termina un rato antes de que te despiertes, porque pasar horas al 100 % desgasta la batería.
+Y hay un segundo truco. Tu móvil aprende a qué hora te levantas. Si lo dejas cargando de noche, se queda en el 80 % y solo termina un rato antes de que te despiertes. Porque pasar horas al 100 % desgasta la batería.
 
 Por eso muchos móviles te dejan limitar la carga al 80 % en los ajustes, y la batería te aguanta más años.
 

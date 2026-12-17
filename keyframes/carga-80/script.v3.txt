@@ -1,21 +1,21 @@
-[curious] Tu móvil carga del cero al ochenta por ciento volando, y del ochenta al cien va lentísimo. Y no es un fallo, lo hace a propósito.
+[curious] Tu móvil carga del cero al ochenta por ciento... volando. Y del ochenta al cien... va lentísimo. Y no es un fallo. [short pause] Lo hace a propósito.
 
 [curious] ¿Por qué frena justo ahí?
 
-[emphasized] Porque llenar una batería es como llenar un vaso hasta el borde: el final se hace despacio para no derramar.
+[emphasized] Porque llenar una batería es como llenar un vaso hasta el borde: [short pause] el final se hace despacio, para no derramar.
 
-[quickly] Imagina que enchufas el móvil antes de salir de casa y lo miras cada cinco minutos.
+[quickly] Imagina que enchufas el móvil antes de salir de casa, y lo miras cada cinco minutos.
 
-[matter-of-fact] Cargar la batería es mover iones de litio de un lado a otro, como gente entrando en un vagón de metro. Al principio el vagón está vacío, así que el cargador empuja con toda la corriente que puede y entran a toda velocidad.
+[matter-of-fact] Cargar la batería es mover iones de litio de un lado a otro, como gente entrando en un vagón de metro. Al principio el vagón está vacío, así que el cargador empuja con toda la corriente que puede... y entran a toda velocidad.
 
-Pero cuanto más se llena, más cuesta colocar cada ion nuevo, y la tensión de la batería sube. Cuando llega a su límite, unos cuatro coma dos voltios, si el cargador siguiera empujando igual, la batería se calentaría y se estropearía.
+[curious] Pero cuanto más se llena, más cuesta colocar cada ion nuevo, y la tensión de la batería sube. Cuando llega a su límite, unos cuatro coma dos voltios... si el cargador siguiera empujando igual, la batería se calentaría, y se estropearía.
 
-[quickly] Así que el cargador cambia de modo. Deja la tensión fija y va bajando la corriente poco a poco, para que los últimos iones encuentren sitio sin forzar. Por eso el último tramo va tan lento.
+[quickly] Así que el cargador cambia de modo. Deja la tensión fija, y va bajando la corriente poco a poco, para que los últimos iones encuentren sitio sin forzar. [short pause] Por eso el último tramo va tan lento.
 
-[impressed] Y hay un segundo truco. Tu móvil aprende a qué hora te levantas. Si lo dejas cargando de noche, se queda en el ochenta por ciento y solo termina un rato antes de que te despiertes, porque pasar horas al 100 % desgasta la batería.
+[impressed] Y hay un segundo truco. Tu móvil aprende a qué hora te levantas. Si lo dejas cargando de noche, se queda en el ochenta por ciento... y solo termina un rato antes de que te despiertes. Porque pasar horas al cien por cien desgasta la batería.
 
 [matter-of-fact] Por eso muchos móviles te dejan limitar la carga al ochenta por ciento en los ajustes, y la batería te aguanta más años.
 
-[emphasized] Así que tu móvil no se cansa al llegar al ochenta. Frena para cuidar tu batería.
+[emphasized] Así que tu móvil no se cansa al llegar al ochenta. [short pause] Frena para cuidar tu batería.
 
 [friendly] Comenta a qué porcentaje lo desenchufas tú, y mándaselo a quien deja el móvil enchufado toda la noche.

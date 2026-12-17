@@ -1,0 +1,2951 @@
+{
+ "duration": 87.079,
+ "silences": [
+  [
+   0.0,
+   0.16
+  ],
+  [
+   2.3,
+   2.47
+  ],
+  [
+   3.16,
+   3.45
+  ],
+  [
+   4.53,
+   4.68
+  ],
+  [
+   5.83,
+   6.33
+  ],
+  [
+   7.27,
+   7.6
+  ],
+  [
+   8.83,
+   9.14
+  ],
+  [
+   10.2,
+   10.45
+  ],
+  [
+   13.15,
+   13.39
+  ],
+  [
+   14.76,
+   14.98
+  ],
+  [
+   15.67,
+   15.97
+  ],
+  [
+   18.31,
+   18.54
+  ],
+  [
+   19.93,
+   20.25
+  ],
+  [
+   23.18,
+   23.4
+  ],
+  [
+   25.23,
+   25.47
+  ],
+  [
+   26.99,
+   27.22
+  ],
+  [
+   30.18,
+   30.57
+  ],
+  [
+   31.19,
+   31.31
+  ],
+  [
+   32.07,
+   32.38
+  ],
+  [
+   33.48,
+   33.6
+  ],
+  [
+   35.49,
+   35.74
+  ],
+  [
+   37.27,
+   37.5
+  ],
+  [
+   38.54,
+   38.77
+  ],
+  [
+   40.34,
+   40.59
+  ],
+  [
+   42.45,
+   42.69
+  ],
+  [
+   43.99,
+   44.24
+  ],
+  [
+   45.19,
+   45.51
+  ],
+  [
+   47.2,
+   47.43
+  ],
+  [
+   48.59,
+   48.93
+  ],
+  [
+   50.98,
+   51.22
+  ],
+  [
+   54.01,
+   54.23
+  ],
+  [
+   56.13,
+   56.49
+  ],
+  [
+   57.64,
+   57.89
+  ],
+  [
+   59.74,
+   59.98
+  ],
+  [
+   61.37,
+   61.64
+  ],
+  [
+   63.1,
+   63.37
+  ],
+  [
+   65.8,
+   66.02
+  ],
+  [
+   67.79,
+   67.97
+  ],
+  [
+   69.09,
+   69.39
+  ],
+  [
+   73.5,
+   73.73
+  ],
+  [
+   75.65,
+   76.03
+  ],
+  [
+   78.51,
+   78.97
+  ],
+  [
+   79.32,
+   79.56
+  ],
+  [
+   80.66,
+   81.07
+  ],
+  [
+   83.2,
+   83.46
+  ],
+  [
+   85.56,
+   85.76
+  ],
+  [
+   86.45,
+   87.07
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ground": "dark",
+   "firstWord": 0
+  },
+  {
+   "id": "porque",
+   "ground": "light",
+   "firstWord": 16
+  },
+  {
+   "id": "casa",
+   "ground": "dark",
+   "firstWord": 50
+  },
+  {
+   "id": "metro",
+   "ground": "light",
+   "firstWord": 66
+  },
+  {
+   "id": "tension",
+   "ground": "dark",
+   "firstWord": 109
+  },
+  {
+   "id": "modo",
+   "ground": "light",
+   "firstWord": 148
+  },
+  {
+   "id": "noche",
+   "ground": "dark",
+   "firstWord": 184
+  },
+  {
+   "id": "ajustes",
+   "ground": "light",
+   "firstWord": 228
+  },
+  {
+   "id": "close",
+   "ground": "dark",
+   "firstWord": 250
+  }
+ ],
+ "blocks": [
+  {
+   "words": [
+    0,
+    1,
+    2
+   ],
+   "slot": "top",
+   "scene": 0
+  },
+  {
+   "words": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "slot": "top",
+   "scene": 0,
+   "br": 8
+  },
+  {
+   "words": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "slot": "top",
+   "scene": 0
+  },
+  {
+   "words": [
+    14,
+    15
+   ],
+   "slot": "top",
+   "scene": 0
+  },
+  {
+   "words": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "slot": "top",
+   "scene": 1,
+   "br": 23
+  },
+  {
+   "words": [
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "slot": "top",
+   "scene": 1,
+   "br": 28
+  },
+  {
+   "words": [
+    30,
+    31,
+    32,
+    33
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    39,
+    40,
+    41
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    47,
+    48,
+    49
+   ],
+   "slot": "top",
+   "scene": 1
+  },
+  {
+   "words": [
+    50,
+    51,
+    52,
+    53,
+    54
+   ],
+   "slot": "top",
+   "scene": 2,
+   "br": 52
+  },
+  {
+   "words": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ],
+   "slot": "top",
+   "scene": 2
+  },
+  {
+   "words": [
+    60,
+    61,
+    62
+   ],
+   "slot": "top",
+   "scene": 2
+  },
+  {
+   "words": [
+    63,
+    64,
+    65
+   ],
+   "slot": "top",
+   "scene": 2
+  },
+  {
+   "words": [
+    66,
+    67,
+    68
+   ],
+   "slot": "top",
+   "scene": 3
+  },
+  {
+   "words": [
+    69,
+    70,
+    71,
+    72,
+    73
+   ],
+   "slot": "top",
+   "scene": 3
+  },
+  {
+   "words": [
+    74,
+    75,
+    76,
+    77,
+    78
+   ],
+   "slot": "top",
+   "scene": 3,
+   "br": 77
+  },
+  {
+   "words": [
+    79,
+    80,
+    81
+   ],
+   "slot": "top",
+   "scene": 3
+  },
+  {
+   "words": [
+    82,
+    83,
+    84,
+    85,
+    86
+   ],
+   "slot": "top",
+   "scene": 3
+  },
+  {
+   "words": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "slot": "top",
+   "scene": 3,
+   "br": 89
+  },
+  {
+   "words": [
+    93,
+    94,
+    95,
+    96,
+    97
+   ],
+   "slot": "top",
+   "scene": 3
+  },
+  {
+   "words": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ],
+   "slot": "top",
+   "scene": 3,
+   "br": 102
+  },
+  {
+   "words": [
+    104,
+    105,
+    106,
+    107,
+    108
+   ],
+   "slot": "top",
+   "scene": 3,
+   "br": 106
+  },
+  {
+   "words": [
+    109,
+    110,
+    111,
+    112,
+    113
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    114,
+    115,
+    116
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    117,
+    118,
+    119
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126
+   ],
+   "slot": "top",
+   "scene": 4,
+   "br": 123
+  },
+  {
+   "words": [
+    127,
+    128,
+    129,
+    130,
+    131
+   ],
+   "slot": "top",
+   "scene": 4,
+   "br": 129
+  },
+  {
+   "words": [
+    132,
+    133,
+    134
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    135,
+    136,
+    137,
+    138
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    139,
+    140
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    141,
+    142,
+    143,
+    144
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    145,
+    146,
+    147
+   ],
+   "slot": "top",
+   "scene": 4
+  },
+  {
+   "words": [
+    148,
+    149,
+    150,
+    151
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    152,
+    153,
+    154
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    155,
+    156,
+    157,
+    158
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    159,
+    160,
+    161,
+    162,
+    163
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    164,
+    165,
+    166
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    167,
+    168,
+    169,
+    170,
+    171
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    172,
+    173,
+    174,
+    175
+   ],
+   "slot": "top",
+   "scene": 5,
+   "br": 174
+  },
+  {
+   "words": [
+    176,
+    177,
+    178,
+    179,
+    180
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    181,
+    182,
+    183
+   ],
+   "slot": "top",
+   "scene": 5
+  },
+  {
+   "words": [
+    184,
+    185,
+    186,
+    187,
+    188
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    189,
+    190,
+    191
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    192,
+    193,
+    194,
+    195,
+    196
+   ],
+   "slot": "top",
+   "scene": 6,
+   "br": 195
+  },
+  {
+   "words": [
+    197,
+    198,
+    199,
+    200
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    201,
+    202
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208
+   ],
+   "slot": "top",
+   "scene": 6,
+   "br": 205
+  },
+  {
+   "words": [
+    209,
+    210,
+    211
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    212,
+    213,
+    214
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    215,
+    216,
+    217,
+    218
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    219,
+    220,
+    221
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    222,
+    223,
+    224
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    225,
+    226,
+    227
+   ],
+   "slot": "top",
+   "scene": 6
+  },
+  {
+   "words": [
+    228,
+    229,
+    230,
+    231
+   ],
+   "slot": "top",
+   "scene": 7
+  },
+  {
+   "words": [
+    232,
+    233,
+    234,
+    235,
+    236
+   ],
+   "slot": "top",
+   "scene": 7
+  },
+  {
+   "words": [
+    237,
+    238,
+    239,
+    240,
+    241,
+    242
+   ],
+   "slot": "top",
+   "scene": 7,
+   "br": 240
+  },
+  {
+   "words": [
+    243,
+    244,
+    245,
+    246,
+    247
+   ],
+   "slot": "top",
+   "scene": 7
+  },
+  {
+   "words": [
+    248,
+    249
+   ],
+   "slot": "top",
+   "scene": 7
+  },
+  {
+   "words": [
+    250,
+    251,
+    252,
+    253
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    254,
+    255,
+    256
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    257,
+    258,
+    259,
+    260
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    261,
+    262,
+    263,
+    264,
+    265
+   ],
+   "slot": "top",
+   "scene": 8,
+   "br": 264
+  },
+  {
+   "words": [
+    266,
+    267,
+    268,
+    269
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    270,
+    271,
+    272
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    273,
+    274,
+    275,
+    276,
+    277
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    278,
+    279,
+    280
+   ],
+   "slot": "top",
+   "scene": 8
+  },
+  {
+   "words": [
+    281,
+    282,
+    283
+   ],
+   "slot": "top",
+   "scene": 8
+  }
+ ],
+ "words": [
+  {
+   "w": "Tu",
+   "key": false,
+   "emoji": null,
+   "t": 0.16,
+   "e": 0.22
+  },
+  {
+   "w": "móvil",
+   "key": false,
+   "emoji": null,
+   "t": 0.28,
+   "e": 0.5
+  },
+  {
+   "w": "carga",
+   "key": false,
+   "emoji": null,
+   "t": 0.58,
+   "e": 0.84
+  },
+  {
+   "w": "del",
+   "key": false,
+   "emoji": null,
+   "t": 0.88,
+   "e": 1.0
+  },
+  {
+   "w": "0",
+   "key": false,
+   "emoji": null,
+   "t": 1.1,
+   "e": 1.26
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 1.3,
+   "e": 1.38
+  },
+  {
+   "w": "80",
+   "key": false,
+   "emoji": null,
+   "t": 1.56,
+   "e": 1.76
+  },
+  {
+   "w": "%",
+   "key": false,
+   "emoji": null,
+   "t": 1.8,
+   "e": 2.26
+  },
+  {
+   "w": "volando,",
+   "key": false,
+   "emoji": null,
+   "t": 2.66,
+   "e": 3.1
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 3.52,
+   "e": 3.6
+  },
+  {
+   "w": "del",
+   "key": false,
+   "emoji": null,
+   "t": 3.68,
+   "e": 3.78
+  },
+  {
+   "w": "80",
+   "key": false,
+   "emoji": null,
+   "t": 3.94,
+   "e": 4.1
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 4.14,
+   "e": 4.22
+  },
+  {
+   "w": "100",
+   "key": false,
+   "emoji": null,
+   "t": 4.28,
+   "e": 4.48
+  },
+  {
+   "w": "va",
+   "key": false,
+   "emoji": null,
+   "t": 4.86,
+   "e": 4.96
+  },
+  {
+   "w": "lentísimo.",
+   "key": true,
+   "emoji": null,
+   "t": 5.04,
+   "e": 5.8
+  },
+  {
+   "w": "Y",
+   "key": false,
+   "emoji": null,
+   "t": 6.38,
+   "e": 6.44
+  },
+  {
+   "w": "no",
+   "key": false,
+   "emoji": null,
+   "t": 6.52,
+   "e": 6.64
+  },
+  {
+   "w": "es",
+   "key": false,
+   "emoji": null,
+   "t": 6.68,
+   "e": 6.8
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 6.84,
+   "e": 6.94
+  },
+  {
+   "w": "fallo,",
+   "key": true,
+   "emoji": null,
+   "t": 6.98,
+   "e": 7.22
+  },
+  {
+   "w": "lo",
+   "key": false,
+   "emoji": null,
+   "t": 7.76,
+   "e": 7.84
+  },
+  {
+   "w": "hace",
+   "key": false,
+   "emoji": null,
+   "t": 7.88,
+   "e": 8.1
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 8.14,
+   "e": 8.18
+  },
+  {
+   "w": "propósito.",
+   "key": true,
+   "emoji": null,
+   "t": 8.24,
+   "e": 8.8
+  },
+  {
+   "w": "¿Por",
+   "key": false,
+   "emoji": null,
+   "t": 9.14,
+   "e": 9.26
+  },
+  {
+   "w": "qué",
+   "key": false,
+   "emoji": null,
+   "t": 9.3,
+   "e": 9.42
+  },
+  {
+   "w": "frena",
+   "key": true,
+   "emoji": null,
+   "t": 9.48,
+   "e": 9.72
+  },
+  {
+   "w": "justo",
+   "key": false,
+   "emoji": null,
+   "t": 9.78,
+   "e": 10.02
+  },
+  {
+   "w": "ahí?",
+   "key": false,
+   "emoji": null,
+   "t": 10.06,
+   "e": 10.18
+  },
+  {
+   "w": "Porque",
+   "key": false,
+   "emoji": null,
+   "t": 10.46,
+   "e": 10.66
+  },
+  {
+   "w": "llenar",
+   "key": false,
+   "emoji": null,
+   "t": 10.72,
+   "e": 10.92
+  },
+  {
+   "w": "una",
+   "key": false,
+   "emoji": null,
+   "t": 10.98,
+   "e": 11.08
+  },
+  {
+   "w": "batería",
+   "key": true,
+   "emoji": null,
+   "t": 11.12,
+   "e": 11.52
+  },
+  {
+   "w": "es",
+   "key": false,
+   "emoji": null,
+   "t": 11.56,
+   "e": 11.68
+  },
+  {
+   "w": "como",
+   "key": false,
+   "emoji": null,
+   "t": 11.72,
+   "e": 11.9
+  },
+  {
+   "w": "llenar",
+   "key": false,
+   "emoji": null,
+   "t": 11.92,
+   "e": 12.18
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 12.22,
+   "e": 12.3
+  },
+  {
+   "w": "vaso",
+   "key": true,
+   "emoji": null,
+   "t": 12.34,
+   "e": 12.54
+  },
+  {
+   "w": "hasta",
+   "key": false,
+   "emoji": null,
+   "t": 12.58,
+   "e": 12.76
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 12.78,
+   "e": 12.86
+  },
+  {
+   "w": "borde:",
+   "key": true,
+   "emoji": null,
+   "t": 12.88,
+   "e": 13.12
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 13.44,
+   "e": 13.52
+  },
+  {
+   "w": "final",
+   "key": false,
+   "emoji": null,
+   "t": 13.58,
+   "e": 13.84
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 13.94,
+   "e": 14.02
+  },
+  {
+   "w": "hace",
+   "key": false,
+   "emoji": null,
+   "t": 14.06,
+   "e": 14.26
+  },
+  {
+   "w": "despacio,",
+   "key": true,
+   "emoji": null,
+   "t": 14.3,
+   "e": 14.74
+  },
+  {
+   "w": "para",
+   "key": false,
+   "emoji": null,
+   "t": 15.0,
+   "e": 15.14
+  },
+  {
+   "w": "no",
+   "key": false,
+   "emoji": null,
+   "t": 15.18,
+   "e": 15.26
+  },
+  {
+   "w": "derramar.",
+   "key": true,
+   "emoji": null,
+   "t": 15.32,
+   "e": 15.66
+  },
+  {
+   "w": "Imagina",
+   "key": false,
+   "emoji": null,
+   "t": 16.02,
+   "e": 16.34
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 16.4,
+   "e": 16.44
+  },
+  {
+   "w": "enchufas",
+   "key": true,
+   "emoji": null,
+   "t": 16.48,
+   "e": 16.86
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 16.9,
+   "e": 16.98
+  },
+  {
+   "w": "móvil",
+   "key": false,
+   "emoji": null,
+   "t": 17.02,
+   "e": 17.22
+  },
+  {
+   "w": "antes",
+   "key": false,
+   "emoji": null,
+   "t": 17.26,
+   "e": 17.52
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 17.56,
+   "e": 17.62
+  },
+  {
+   "w": "salir",
+   "key": false,
+   "emoji": null,
+   "t": 17.68,
+   "e": 17.9
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 17.94,
+   "e": 18.0
+  },
+  {
+   "w": "casa,",
+   "key": true,
+   "emoji": null,
+   "t": 18.06,
+   "e": 18.3
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 18.54,
+   "e": 18.58
+  },
+  {
+   "w": "lo",
+   "key": false,
+   "emoji": null,
+   "t": 18.62,
+   "e": 18.68
+  },
+  {
+   "w": "miras",
+   "key": false,
+   "emoji": null,
+   "t": 18.72,
+   "e": 18.96
+  },
+  {
+   "w": "cada",
+   "key": false,
+   "emoji": null,
+   "t": 19.02,
+   "e": 19.2
+  },
+  {
+   "w": "cinco",
+   "key": true,
+   "emoji": null,
+   "t": 19.26,
+   "e": 19.48
+  },
+  {
+   "w": "minutos.",
+   "key": false,
+   "emoji": null,
+   "t": 19.54,
+   "e": 19.94
+  },
+  {
+   "w": "Cargar",
+   "key": false,
+   "emoji": null,
+   "t": 20.26,
+   "e": 20.56
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 20.6,
+   "e": 20.66
+  },
+  {
+   "w": "batería",
+   "key": false,
+   "emoji": null,
+   "t": 20.68,
+   "e": 21.08
+  },
+  {
+   "w": "es",
+   "key": false,
+   "emoji": null,
+   "t": 21.12,
+   "e": 21.24
+  },
+  {
+   "w": "mover",
+   "key": false,
+   "emoji": null,
+   "t": 21.3,
+   "e": 21.54
+  },
+  {
+   "w": "iones",
+   "key": true,
+   "emoji": null,
+   "t": 21.62,
+   "e": 21.88
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 21.92,
+   "e": 21.98
+  },
+  {
+   "w": "litio",
+   "key": false,
+   "emoji": null,
+   "t": 22.04,
+   "e": 22.32
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 22.38,
+   "e": 22.46
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 22.52,
+   "e": 22.6
+  },
+  {
+   "w": "lado",
+   "key": false,
+   "emoji": null,
+   "t": 22.66,
+   "e": 22.84
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 22.88,
+   "e": 22.92
+  },
+  {
+   "w": "otro,",
+   "key": true,
+   "emoji": null,
+   "t": 22.96,
+   "e": 23.16
+  },
+  {
+   "w": "como",
+   "key": false,
+   "emoji": null,
+   "t": 23.42,
+   "e": 23.58
+  },
+  {
+   "w": "gente",
+   "key": false,
+   "emoji": null,
+   "t": 23.64,
+   "e": 23.9
+  },
+  {
+   "w": "entrando",
+   "key": false,
+   "emoji": null,
+   "t": 23.92,
+   "e": 24.32
+  },
+  {
+   "w": "en",
+   "key": false,
+   "emoji": null,
+   "t": 24.34,
+   "e": 24.42
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 24.46,
+   "e": 24.52
+  },
+  {
+   "w": "vagón",
+   "key": false,
+   "emoji": null,
+   "t": 24.56,
+   "e": 24.8
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 24.84,
+   "e": 24.9
+  },
+  {
+   "w": "metro.",
+   "key": true,
+   "emoji": null,
+   "t": 24.96,
+   "e": 25.22
+  },
+  {
+   "w": "Al",
+   "key": false,
+   "emoji": null,
+   "t": 25.5,
+   "e": 25.58
+  },
+  {
+   "w": "principio",
+   "key": false,
+   "emoji": null,
+   "t": 25.64,
+   "e": 26.06
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 26.1,
+   "e": 26.16
+  },
+  {
+   "w": "vagón",
+   "key": false,
+   "emoji": null,
+   "t": 26.2,
+   "e": 26.44
+  },
+  {
+   "w": "está",
+   "key": false,
+   "emoji": null,
+   "t": 26.48,
+   "e": 26.64
+  },
+  {
+   "w": "vacío,",
+   "key": true,
+   "emoji": null,
+   "t": 26.68,
+   "e": 26.96
+  },
+  {
+   "w": "así",
+   "key": false,
+   "emoji": null,
+   "t": 27.26,
+   "e": 27.46
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 27.52,
+   "e": 27.58
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 27.6,
+   "e": 27.68
+  },
+  {
+   "w": "cargador",
+   "key": false,
+   "emoji": null,
+   "t": 27.76,
+   "e": 28.12
+  },
+  {
+   "w": "empuja",
+   "key": true,
+   "emoji": null,
+   "t": 28.16,
+   "e": 28.52
+  },
+  {
+   "w": "con",
+   "key": false,
+   "emoji": null,
+   "t": 28.6,
+   "e": 28.74
+  },
+  {
+   "w": "toda",
+   "key": false,
+   "emoji": null,
+   "t": 28.9,
+   "e": 29.12
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 29.18,
+   "e": 29.22
+  },
+  {
+   "w": "corriente",
+   "key": true,
+   "emoji": null,
+   "t": 29.28,
+   "e": 29.74
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 29.78,
+   "e": 29.9
+  },
+  {
+   "w": "puede,",
+   "key": false,
+   "emoji": null,
+   "t": 29.92,
+   "e": 30.18
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 30.6,
+   "e": 30.66
+  },
+  {
+   "w": "entran",
+   "key": false,
+   "emoji": null,
+   "t": 30.74,
+   "e": 31.1
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 31.14,
+   "e": 31.18
+  },
+  {
+   "w": "toda",
+   "key": false,
+   "emoji": null,
+   "t": 31.32,
+   "e": 31.58
+  },
+  {
+   "w": "velocidad.",
+   "key": true,
+   "emoji": null,
+   "t": 31.62,
+   "e": 32.119
+  },
+  {
+   "w": "Pero",
+   "key": false,
+   "emoji": null,
+   "t": 32.4,
+   "e": 32.58
+  },
+  {
+   "w": "cuanto",
+   "key": false,
+   "emoji": null,
+   "t": 32.68,
+   "e": 32.92
+  },
+  {
+   "w": "más",
+   "key": false,
+   "emoji": null,
+   "t": 32.98,
+   "e": 33.1
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 33.14,
+   "e": 33.2
+  },
+  {
+   "w": "llena,",
+   "key": true,
+   "emoji": null,
+   "t": 33.24,
+   "e": 33.46
+  },
+  {
+   "w": "más",
+   "key": false,
+   "emoji": null,
+   "t": 33.72,
+   "e": 33.88
+  },
+  {
+   "w": "cuesta",
+   "key": false,
+   "emoji": null,
+   "t": 33.94,
+   "e": 34.22
+  },
+  {
+   "w": "colocar",
+   "key": true,
+   "emoji": null,
+   "t": 34.3,
+   "e": 34.66
+  },
+  {
+   "w": "cada",
+   "key": false,
+   "emoji": null,
+   "t": 34.74,
+   "e": 34.96
+  },
+  {
+   "w": "ion",
+   "key": false,
+   "emoji": null,
+   "t": 35.04,
+   "e": 35.2
+  },
+  {
+   "w": "nuevo,",
+   "key": false,
+   "emoji": null,
+   "t": 35.24,
+   "e": 35.46
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 35.76,
+   "e": 35.8
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 35.84,
+   "e": 35.9
+  },
+  {
+   "w": "tensión",
+   "key": true,
+   "emoji": null,
+   "t": 35.96,
+   "e": 36.32
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 36.36,
+   "e": 36.4
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 36.44,
+   "e": 36.48
+  },
+  {
+   "w": "batería",
+   "key": false,
+   "emoji": null,
+   "t": 36.52,
+   "e": 36.92
+  },
+  {
+   "w": "sube.",
+   "key": false,
+   "emoji": null,
+   "t": 37.02,
+   "e": 37.26
+  },
+  {
+   "w": "Cuando",
+   "key": false,
+   "emoji": null,
+   "t": 37.52,
+   "e": 37.72
+  },
+  {
+   "w": "llega",
+   "key": false,
+   "emoji": null,
+   "t": 37.76,
+   "e": 37.98
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 38.0,
+   "e": 38.04
+  },
+  {
+   "w": "su",
+   "key": false,
+   "emoji": null,
+   "t": 38.1,
+   "e": 38.16
+  },
+  {
+   "w": "límite,",
+   "key": true,
+   "emoji": null,
+   "t": 38.2,
+   "e": 38.5
+  },
+  {
+   "w": "unos",
+   "key": false,
+   "emoji": null,
+   "t": 38.84,
+   "e": 39.08
+  },
+  {
+   "w": "4,2",
+   "key": false,
+   "emoji": null,
+   "t": 39.38,
+   "e": 39.86
+  },
+  {
+   "w": "voltios,",
+   "key": false,
+   "emoji": null,
+   "t": 39.92,
+   "e": 40.32
+  },
+  {
+   "w": "si",
+   "key": false,
+   "emoji": null,
+   "t": 40.66,
+   "e": 40.72
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 40.76,
+   "e": 40.82
+  },
+  {
+   "w": "cargador",
+   "key": false,
+   "emoji": null,
+   "t": 40.88,
+   "e": 41.24
+  },
+  {
+   "w": "siguiera",
+   "key": false,
+   "emoji": null,
+   "t": 41.34,
+   "e": 41.64
+  },
+  {
+   "w": "empujando",
+   "key": true,
+   "emoji": null,
+   "t": 41.68,
+   "e": 42.14
+  },
+  {
+   "w": "igual,",
+   "key": false,
+   "emoji": null,
+   "t": 42.18,
+   "e": 42.42
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 42.78,
+   "e": 42.84
+  },
+  {
+   "w": "batería",
+   "key": false,
+   "emoji": null,
+   "t": 42.88,
+   "e": 43.22
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 43.32,
+   "e": 43.38
+  },
+  {
+   "w": "calentaría,",
+   "key": true,
+   "emoji": null,
+   "t": 43.42,
+   "e": 43.98
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 44.28,
+   "e": 44.34
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 44.42,
+   "e": 44.5
+  },
+  {
+   "w": "estropearía.",
+   "key": true,
+   "emoji": null,
+   "t": 44.54,
+   "e": 45.16
+  },
+  {
+   "w": "Así",
+   "key": false,
+   "emoji": null,
+   "t": 45.56,
+   "e": 45.8
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 45.86,
+   "e": 45.92
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 45.96,
+   "e": 46.04
+  },
+  {
+   "w": "cargador",
+   "key": false,
+   "emoji": null,
+   "t": 46.12,
+   "e": 46.5
+  },
+  {
+   "w": "cambia",
+   "key": false,
+   "emoji": null,
+   "t": 46.6,
+   "e": 46.86
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 46.9,
+   "e": 46.94
+  },
+  {
+   "w": "modo.",
+   "key": true,
+   "emoji": null,
+   "t": 47.0,
+   "e": 47.18
+  },
+  {
+   "w": "Deja",
+   "key": false,
+   "emoji": null,
+   "t": 47.52,
+   "e": 47.72
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 47.78,
+   "e": 47.84
+  },
+  {
+   "w": "tensión",
+   "key": false,
+   "emoji": null,
+   "t": 47.88,
+   "e": 48.24
+  },
+  {
+   "w": "fija,",
+   "key": true,
+   "emoji": null,
+   "t": 48.34,
+   "e": 48.58
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 48.96,
+   "e": 49.0
+  },
+  {
+   "w": "va",
+   "key": false,
+   "emoji": null,
+   "t": 49.04,
+   "e": 49.12
+  },
+  {
+   "w": "bajando",
+   "key": true,
+   "emoji": null,
+   "t": 49.16,
+   "e": 49.5
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 49.56,
+   "e": 49.62
+  },
+  {
+   "w": "corriente",
+   "key": false,
+   "emoji": null,
+   "t": 49.68,
+   "e": 50.14
+  },
+  {
+   "w": "poco",
+   "key": false,
+   "emoji": null,
+   "t": 50.3,
+   "e": 50.54
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 50.58,
+   "e": 50.62
+  },
+  {
+   "w": "poco,",
+   "key": false,
+   "emoji": null,
+   "t": 50.7,
+   "e": 50.92
+  },
+  {
+   "w": "para",
+   "key": false,
+   "emoji": null,
+   "t": 51.24,
+   "e": 51.4
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 51.46,
+   "e": 51.54
+  },
+  {
+   "w": "los",
+   "key": false,
+   "emoji": null,
+   "t": 51.58,
+   "e": 51.7
+  },
+  {
+   "w": "últimos",
+   "key": true,
+   "emoji": null,
+   "t": 51.76,
+   "e": 52.12
+  },
+  {
+   "w": "iones",
+   "key": false,
+   "emoji": null,
+   "t": 52.18,
+   "e": 52.48
+  },
+  {
+   "w": "encuentren",
+   "key": false,
+   "emoji": null,
+   "t": 52.52,
+   "e": 53.02
+  },
+  {
+   "w": "sitio",
+   "key": false,
+   "emoji": null,
+   "t": 53.12,
+   "e": 53.4
+  },
+  {
+   "w": "sin",
+   "key": false,
+   "emoji": null,
+   "t": 53.48,
+   "e": 53.64
+  },
+  {
+   "w": "forzar.",
+   "key": true,
+   "emoji": null,
+   "t": 53.68,
+   "e": 54.0
+  },
+  {
+   "w": "Por",
+   "key": false,
+   "emoji": null,
+   "t": 54.24,
+   "e": 54.34
+  },
+  {
+   "w": "eso",
+   "key": false,
+   "emoji": null,
+   "t": 54.38,
+   "e": 54.58
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 54.62,
+   "e": 54.7
+  },
+  {
+   "w": "último",
+   "key": false,
+   "emoji": null,
+   "t": 54.76,
+   "e": 55.06
+  },
+  {
+   "w": "tramo",
+   "key": true,
+   "emoji": null,
+   "t": 55.14,
+   "e": 55.38
+  },
+  {
+   "w": "va",
+   "key": false,
+   "emoji": null,
+   "t": 55.44,
+   "e": 55.54
+  },
+  {
+   "w": "tan",
+   "key": false,
+   "emoji": null,
+   "t": 55.62,
+   "e": 55.76
+  },
+  {
+   "w": "lento.",
+   "key": true,
+   "emoji": null,
+   "t": 55.8,
+   "e": 56.12
+  },
+  {
+   "w": "Y",
+   "key": false,
+   "emoji": null,
+   "t": 56.54,
+   "e": 56.6
+  },
+  {
+   "w": "hay",
+   "key": false,
+   "emoji": null,
+   "t": 56.64,
+   "e": 56.78
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 56.82,
+   "e": 56.9
+  },
+  {
+   "w": "segundo",
+   "key": false,
+   "emoji": null,
+   "t": 56.96,
+   "e": 57.26
+  },
+  {
+   "w": "truco.",
+   "key": true,
+   "emoji": null,
+   "t": 57.32,
+   "e": 57.58
+  },
+  {
+   "w": "Tu",
+   "key": false,
+   "emoji": null,
+   "t": 57.9,
+   "e": 57.96
+  },
+  {
+   "w": "móvil",
+   "key": false,
+   "emoji": null,
+   "t": 58.02,
+   "e": 58.24
+  },
+  {
+   "w": "aprende",
+   "key": false,
+   "emoji": null,
+   "t": 58.3,
+   "e": 58.66
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 58.7,
+   "e": 58.74
+  },
+  {
+   "w": "qué",
+   "key": false,
+   "emoji": null,
+   "t": 58.8,
+   "e": 58.94
+  },
+  {
+   "w": "hora",
+   "key": true,
+   "emoji": null,
+   "t": 58.98,
+   "e": 59.12
+  },
+  {
+   "w": "te",
+   "key": false,
+   "emoji": null,
+   "t": 59.18,
+   "e": 59.24
+  },
+  {
+   "w": "levantas.",
+   "key": false,
+   "emoji": null,
+   "t": 59.28,
+   "e": 59.74
+  },
+  {
+   "w": "Si",
+   "key": false,
+   "emoji": null,
+   "t": 60.06,
+   "e": 60.12
+  },
+  {
+   "w": "lo",
+   "key": false,
+   "emoji": null,
+   "t": 60.18,
+   "e": 60.24
+  },
+  {
+   "w": "dejas",
+   "key": false,
+   "emoji": null,
+   "t": 60.28,
+   "e": 60.56
+  },
+  {
+   "w": "cargando",
+   "key": false,
+   "emoji": null,
+   "t": 60.6,
+   "e": 60.98
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 61.0,
+   "e": 61.06
+  },
+  {
+   "w": "noche,",
+   "key": true,
+   "emoji": null,
+   "t": 61.12,
+   "e": 61.34
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 61.7,
+   "e": 61.76
+  },
+  {
+   "w": "queda",
+   "key": false,
+   "emoji": null,
+   "t": 61.8,
+   "e": 62.02
+  },
+  {
+   "w": "en",
+   "key": false,
+   "emoji": null,
+   "t": 62.04,
+   "e": 62.1
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 62.14,
+   "e": 62.2
+  },
+  {
+   "w": "80",
+   "key": false,
+   "emoji": null,
+   "t": 62.4,
+   "e": 62.6
+  },
+  {
+   "w": "%",
+   "key": false,
+   "emoji": null,
+   "t": 62.64,
+   "e": 63.08
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 63.4,
+   "e": 63.44
+  },
+  {
+   "w": "solo",
+   "key": false,
+   "emoji": null,
+   "t": 63.54,
+   "e": 63.68
+  },
+  {
+   "w": "termina",
+   "key": true,
+   "emoji": null,
+   "t": 63.74,
+   "e": 64.099
+  },
+  {
+   "w": "un",
+   "key": false,
+   "emoji": null,
+   "t": 64.16,
+   "e": 64.239
+  },
+  {
+   "w": "rato",
+   "key": false,
+   "emoji": null,
+   "t": 64.3,
+   "e": 64.519
+  },
+  {
+   "w": "antes",
+   "key": false,
+   "emoji": null,
+   "t": 64.58,
+   "e": 64.86
+  },
+  {
+   "w": "de",
+   "key": false,
+   "emoji": null,
+   "t": 64.9,
+   "e": 64.98
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 65.019,
+   "e": 65.08
+  },
+  {
+   "w": "te",
+   "key": false,
+   "emoji": null,
+   "t": 65.12,
+   "e": 65.2
+  },
+  {
+   "w": "despiertes.",
+   "key": true,
+   "emoji": null,
+   "t": 65.239,
+   "e": 65.78
+  },
+  {
+   "w": "Porque",
+   "key": false,
+   "emoji": null,
+   "t": 66.04,
+   "e": 66.28
+  },
+  {
+   "w": "pasar",
+   "key": false,
+   "emoji": null,
+   "t": 66.4,
+   "e": 66.66
+  },
+  {
+   "w": "horas",
+   "key": false,
+   "emoji": null,
+   "t": 66.7,
+   "e": 66.92
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 67.0,
+   "e": 67.1
+  },
+  {
+   "w": "100",
+   "key": false,
+   "emoji": null,
+   "t": 67.16,
+   "e": 67.34
+  },
+  {
+   "w": "%",
+   "key": false,
+   "emoji": null,
+   "t": 67.38,
+   "e": 67.76
+  },
+  {
+   "w": "desgasta",
+   "key": true,
+   "emoji": null,
+   "t": 68.06,
+   "e": 68.54
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 68.6,
+   "e": 68.66
+  },
+  {
+   "w": "batería.",
+   "key": false,
+   "emoji": null,
+   "t": 68.68,
+   "e": 69.08
+  },
+  {
+   "w": "Por",
+   "key": false,
+   "emoji": null,
+   "t": 69.4,
+   "e": 69.5
+  },
+  {
+   "w": "eso",
+   "key": false,
+   "emoji": null,
+   "t": 69.54,
+   "e": 69.74
+  },
+  {
+   "w": "muchos",
+   "key": false,
+   "emoji": null,
+   "t": 69.82,
+   "e": 70.08
+  },
+  {
+   "w": "móviles",
+   "key": false,
+   "emoji": null,
+   "t": 70.14,
+   "e": 70.48
+  },
+  {
+   "w": "te",
+   "key": false,
+   "emoji": null,
+   "t": 70.58,
+   "e": 70.64
+  },
+  {
+   "w": "dejan",
+   "key": false,
+   "emoji": null,
+   "t": 70.7,
+   "e": 70.94
+  },
+  {
+   "w": "limitar",
+   "key": true,
+   "emoji": null,
+   "t": 71.0,
+   "e": 71.36
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 71.42,
+   "e": 71.48
+  },
+  {
+   "w": "carga",
+   "key": false,
+   "emoji": null,
+   "t": 71.58,
+   "e": 71.8
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 71.84,
+   "e": 71.92
+  },
+  {
+   "w": "80",
+   "key": false,
+   "emoji": null,
+   "t": 72.12,
+   "e": 72.32
+  },
+  {
+   "w": "%",
+   "key": false,
+   "emoji": null,
+   "t": 72.36,
+   "e": 72.78
+  },
+  {
+   "w": "en",
+   "key": false,
+   "emoji": null,
+   "t": 72.82,
+   "e": 72.88
+  },
+  {
+   "w": "los",
+   "key": false,
+   "emoji": null,
+   "t": 72.92,
+   "e": 73.02
+  },
+  {
+   "w": "ajustes,",
+   "key": false,
+   "emoji": null,
+   "t": 73.08,
+   "e": 73.48
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 73.76,
+   "e": 73.8
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 73.84,
+   "e": 73.9
+  },
+  {
+   "w": "batería",
+   "key": false,
+   "emoji": null,
+   "t": 73.94,
+   "e": 74.34
+  },
+  {
+   "w": "te",
+   "key": false,
+   "emoji": null,
+   "t": 74.46,
+   "e": 74.54
+  },
+  {
+   "w": "aguanta",
+   "key": false,
+   "emoji": null,
+   "t": 74.58,
+   "e": 74.98
+  },
+  {
+   "w": "más",
+   "key": false,
+   "emoji": null,
+   "t": 75.1,
+   "e": 75.32
+  },
+  {
+   "w": "años.",
+   "key": true,
+   "emoji": null,
+   "t": 75.38,
+   "e": 75.66
+  },
+  {
+   "w": "Así",
+   "key": false,
+   "emoji": null,
+   "t": 76.08,
+   "e": 76.34
+  },
+  {
+   "w": "que",
+   "key": false,
+   "emoji": null,
+   "t": 76.42,
+   "e": 76.5
+  },
+  {
+   "w": "tu",
+   "key": false,
+   "emoji": null,
+   "t": 76.54,
+   "e": 76.62
+  },
+  {
+   "w": "móvil",
+   "key": false,
+   "emoji": null,
+   "t": 76.66,
+   "e": 76.92
+  },
+  {
+   "w": "no",
+   "key": false,
+   "emoji": null,
+   "t": 77.02,
+   "e": 77.1
+  },
+  {
+   "w": "se",
+   "key": false,
+   "emoji": null,
+   "t": 77.16,
+   "e": 77.26
+  },
+  {
+   "w": "cansa",
+   "key": true,
+   "emoji": null,
+   "t": 77.3,
+   "e": 77.58
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 77.6,
+   "e": 77.68
+  },
+  {
+   "w": "llegar",
+   "key": false,
+   "emoji": null,
+   "t": 77.7,
+   "e": 77.96
+  },
+  {
+   "w": "al",
+   "key": false,
+   "emoji": null,
+   "t": 78.0,
+   "e": 78.06
+  },
+  {
+   "w": "80.",
+   "key": false,
+   "emoji": null,
+   "t": 78.26,
+   "e": 78.48
+  },
+  {
+   "w": "Frena",
+   "key": true,
+   "emoji": null,
+   "t": 79.04,
+   "e": 79.3
+  },
+  {
+   "w": "para",
+   "key": false,
+   "emoji": null,
+   "t": 79.56,
+   "e": 79.72
+  },
+  {
+   "w": "cuidar",
+   "key": false,
+   "emoji": null,
+   "t": 79.78,
+   "e": 80.08
+  },
+  {
+   "w": "tu",
+   "key": false,
+   "emoji": null,
+   "t": 80.14,
+   "e": 80.22
+  },
+  {
+   "w": "batería.",
+   "key": false,
+   "emoji": null,
+   "t": 80.26,
+   "e": 80.64
+  },
+  {
+   "w": "Comenta",
+   "key": true,
+   "emoji": "💬",
+   "t": 81.08,
+   "e": 81.48
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 81.52,
+   "e": 81.56
+  },
+  {
+   "w": "qué",
+   "key": false,
+   "emoji": null,
+   "t": 81.62,
+   "e": 81.74
+  },
+  {
+   "w": "porcentaje",
+   "key": false,
+   "emoji": null,
+   "t": 81.78,
+   "e": 82.34
+  },
+  {
+   "w": "lo",
+   "key": false,
+   "emoji": null,
+   "t": 82.38,
+   "e": 82.44
+  },
+  {
+   "w": "desenchufas",
+   "key": false,
+   "emoji": null,
+   "t": 82.48,
+   "e": 83.04
+  },
+  {
+   "w": "tú,",
+   "key": true,
+   "emoji": null,
+   "t": 83.1,
+   "e": 83.18
+  },
+  {
+   "w": "y",
+   "key": false,
+   "emoji": null,
+   "t": 83.48,
+   "e": 83.52
+  },
+  {
+   "w": "mándaselo",
+   "key": false,
+   "emoji": null,
+   "t": 83.58,
+   "e": 84.04
+  },
+  {
+   "w": "a",
+   "key": false,
+   "emoji": null,
+   "t": 84.08,
+   "e": 84.12
+  },
+  {
+   "w": "quien",
+   "key": false,
+   "emoji": null,
+   "t": 84.18,
+   "e": 84.36
+  },
+  {
+   "w": "deja",
+   "key": false,
+   "emoji": null,
+   "t": 84.42,
+   "e": 84.64
+  },
+  {
+   "w": "el",
+   "key": false,
+   "emoji": null,
+   "t": 84.68,
+   "e": 84.74
+  },
+  {
+   "w": "móvil",
+   "key": false,
+   "emoji": null,
+   "t": 84.8,
+   "e": 85.0
+  },
+  {
+   "w": "enchufado",
+   "key": false,
+   "emoji": null,
+   "t": 85.04,
+   "e": 85.54
+  },
+  {
+   "w": "toda",
+   "key": false,
+   "emoji": null,
+   "t": 85.78,
+   "e": 86.02
+  },
+  {
+   "w": "la",
+   "key": false,
+   "emoji": null,
+   "t": 86.06,
+   "e": 86.12
+  },
+  {
+   "w": "noche.",
+   "key": true,
+   "emoji": null,
+   "t": 86.16,
+   "e": 86.44
+  }
+ ]
+}
