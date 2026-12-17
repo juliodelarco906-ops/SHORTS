@@ -1,6 +1,6 @@
-# Dentro de la Máquina
+# Cero Magia
 
-**Lo que tocas cada día, abierto por dentro en 50 segundos.**
+**Nada de lo que usas cada día es magia. Te enseñamos el truco en 50 segundos.**
 
 ## Análisis del pack (Keyframes 0.2.14)
 
@@ -23,13 +23,13 @@ El ZIP es un kit que hace shorts explicativos con código (Remotion), voz de Ele
 
 ## El canal
 
-- **Nombre:** Dentro de la Máquina
-- **Handle:** @dentrodelamaquina (compruébalo en YouTube; si está cogido: @dentrodlamaquina o @dentro.maquina)
+- **Nombre:** Cero Magia
+- **Handle:** @ceromagia (compruébalo en YouTube; si está cogido: @ceromagia.tech o @ceromagiaok)
 - **Descripción:**
-  > Abrimos por dentro lo que usas cada día: tu móvil, tu tarjeta, tu microondas. Un objeto, un misterio, 50 segundos. Nuevo short cada día a las 21:30.
-- **Foto de perfil:** un engranaje dorado partido en corte sobre fondo negro (mismo dorado que el acento de los vídeos).
-- **Banner:** "Lo que tocas cada día, por dentro." en blanco sobre negro, con 3 objetos en corte (móvil, tarjeta, microondas).
-- **Voz:** "Dentro de la Maquina - Narrador" (ya está en tu ElevenLabs), modelo multilingüe v2.
+  > Tu móvil, tu tarjeta, tu microondas parecen magia. No lo son. Cada día, un objeto y su truco en 50 segundos. Nuevo short cada día a las 21:30.
+- **Foto de perfil:** una varita mágica tachada, en dorado sobre fondo negro (mismo dorado que el acento de los vídeos).
+- **Banner:** "Nada es magia." en blanco sobre negro, con 3 objetos en corte (móvil, tarjeta, microondas).
+- **Voz:** "David Martin" de tu ElevenLabs (español de España, profesional), modelo multilingüe v2, acelerada un 25 % al montar. Distinta de la de tus otros proyectos.
 - **Estilo:** fondo casi negro, objetos reales con detalle, un solo acento dorado, subtítulos blancos arriba con la palabra clave resaltada.
 
 ## Calendario de publicación
@@ -55,6 +55,6 @@ El ZIP es un kit que hace shorts explicativos con código (Remotion), voz de Ele
 
 En tu ordenador, con el pack ya instalado (lee su SETUP.md), pega en tu agente:
 
-> /full-visual Haz este reel en español con mi voz "Dentro de la Maquina - Narrador". El guion aprobado está en shorts/0X-....md. Formato 9:16, 45-60 s.
+> /full-visual Haz este reel en español con la voz "David Martin" de ElevenLabs. El guion aprobado está en shorts/0X-....md. Formato 9:16, 45-60 s.
 
 El kit pide aprobar el guion: ya lo está. Las locuciones generadas están en `shorts/audio/`.
