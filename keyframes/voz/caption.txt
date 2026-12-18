@@ -1,0 +1,51 @@
+# Tu voz en los audios (Ni Idea). Voice: Marcos v3, atempo 1.2, pauses 0.2 s, held pauses before each reveal.
+== hook | ground: dark
+Te *escuchas* en un audio
+de *WhatsApp* y piensas,
+¿en *serio* esa es mi voz?
+Da un cringe que *flipas.*
+Pero la que tú oyes
+no es tu voz real.
+== verdad | ground: light
+¿Entonces cuál es la de *verdad?*
+La del *audio.*
+La que oyen los *demás.*
+== bus | ground: dark
+Imagina que *hablas* con tus
+*colegas* en el bus.
+== aire | ground: light
+Tu voz sale por la boca,
+*viaja* por el aire,
+y les entra por los *oídos.*
+Así te oyen *ellos.*
+== hueso | ground: dark
+Pero tú te oyes
+también por *dentro.*
+La *vibración* de tu garganta
+viaja por los *huesos* del
+*cráneo* hasta el oído.
+Y el *hueso* deja
+pasar mejor los *graves.*
+Por eso, dentro de tu *cabeza,*
+tu voz *suena* más
+grave y más *potente.*
+== grabacion | ground: light
+El móvil solo *graba* el aire.
+Te quita los *graves* del hueso,
+y *suenas* más agudo
+y más *flojito.*
+Joder, como si fueras otra *persona.*
+== truco | ground: dark
+La solución es *escucharte* más.
+A los *locutores* y a los
+*youtubers* les pasa lo mismo,
+y al final se *acostumbran.*
+== close | ground: light
+Así que esa voz
+rara del *audio,*
+es la que oye
+todo el *mundo.*
+💬 *Comenta* si te da
+cringe tu *propia* voz,
+y *mándaselo* a quien manda
+audios de cinco *minutos.*

@@ -1,0 +1,1 @@
+La que oyen:1.15,Imagina que:0.6,Tu voz sale:0.6,Pero tú te oyes:0.6,Por eso, dentro:0.55,El móvil:0.6,Joder:0.55,La solución:0.6,Así que esa:0.8,es la que oye:0.6,Comenta si:0.95,Pero la que tú:0.8,¿Entonces cuál:0.6

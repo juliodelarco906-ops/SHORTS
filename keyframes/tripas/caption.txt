@@ -1,0 +1,49 @@
+# Tripas que rugen (Ni Idea). Voice: Marcos v3, atempo 1.2, pauses 0.2 s, held pauses before each reveal.
+== hook | ground: dark
+Examen, *silencio* total,
+y de *repente,*
+tus tripas *rugiendo*
+como un *dinosaurio.*
+Y no, no siempre es *hambre.*
+== limpieza | ground: light
+¿Entonces qué es ese *ruido?*
+Tu *intestino* haciendo limpieza.
+== clase | ground: dark
+Imagina que llevas
+horas sin *comer,*
+en mitad de la *clase.*
+== ola | ground: light
+Cuando el *estómago* se vacía,
+cada hora y *media*
+o dos *horas,*
+*empieza* una ola de
+*contracciones* que lo barre
+todo hacia *delante.*
+Restos de *comida,*
+*líquido,* y gas.
+== burbujas | ground: dark
+Ese gas y ese *líquido,*
+*apretados* por los tubos,
+hacen *burbujas.*
+Eso es el *rugido.*
+Y hasta tiene nombre,
+*borborigmo.*
+== vacio | ground: light
+Con el *estómago* vacío
+se oye más,
+porque no hay *comida*
+que apague el *sonido.*
+*Joder,* justo en el silencio
+del *examen.*
+== truco | ground: dark
+El *truco,*
+come algo antes aunque sea poco,
+y bebe agua a *sorbos.*
+== close | ground: light
+Así que tus *tripas*
+no te están *troleando.*
+Están *limpiando.*
+💬 *Comenta* en qué momento
+te han *rugido* peor,
+y *mándaselo* a quien
+le *suenan* en clase.

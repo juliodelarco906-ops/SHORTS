@@ -125,3 +125,63 @@ Durante la primera hora de cada vídeo, contesta a todos los comentarios.
   #curiosidades #mcdonalds #comida #sabiasque #shorts
   ```
 - **Comentario fijado:** `¿Qué comida te llega peor a domicilio? 🍟👇`
+
+## Tanda 2: estilo más joven (música suave, efectos, algún "joder")
+
+> En YouTube, una palabrota fuerte en los primeros 7 segundos puede limitar los anuncios. Por eso en estos vídeos el "joder" aparece siempre más tarde.
+
+### Tu voz en los audios
+- **Título:** ¿Por qué te da CRINGE tu voz en los audios? 🎙️
+- **Descripción:**
+  ```
+  La voz del audio es la de verdad. La que oyes tú dentro de tu cabeza, no.
+  ¿Te da cringe escucharte? 👇
+
+  #curiosidades #whatsapp #cringe #sabiasque #shorts
+  ```
+- **Comentario fijado:** `Sé sincero: ¿te escuchas tus propios audios? 🎙️👇`
+
+### El bajón del Monster
+- **Título:** El Monster NO te da energía, te la PRESTA ⚡
+- **Descripción:**
+  ```
+  Por eso a las 2 horas estás más reventado que antes. Es química.
+  ¿Cuántos te tomas en exámenes? 👇
+
+  #curiosidades #monster #examenes #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿Cuántas latas en época de exámenes? ⚡👇`
+
+### Las matemáticas del Gordo
+- **Título:** Por qué casi nadie gana dinero con el Gordo 🎄
+- **Descripción:**
+  ```
+  1 entre 100.000. De media tardarías 100.000 años en que te tocara.
+  ¿Qué harías si te tocara? 👇
+
+  #loteriadenavidad #elgordo #curiosidades #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿Qué es lo primero que harías si te toca? 🍀👇`
+- **Mejor día para subirlo:** antes del sorteo del 22 de diciembre.
+
+### Escalofríos con una canción
+- **Título:** Por qué se te pone la piel de gallina en el DROP 🥶
+- **Descripción:**
+  ```
+  Es tu cerebro soltando dopamina. Lo midieron con escáneres en 2011.
+  ¿Qué canción te lo hace? 👇
+
+  #musica #curiosidades #dopamina #sabiasque #shorts
+  ```
+- **Comentario fijado:** `Deja la canción que te pone la piel de gallina 🥶👇`
+
+### Tripas que rugen
+- **Título:** Por qué te rugen las tripas justo en el EXAMEN 🦖
+- **Descripción:**
+  ```
+  No siempre es hambre: es tu intestino haciendo limpieza.
+  ¿Cuándo te han rugido peor? 👇
+
+  #curiosidades #examen #cuerpohumano #sabiasque #shorts
+  ```
+- **Comentario fijado:** `¿En qué momento te han rugido peor? 💀👇`

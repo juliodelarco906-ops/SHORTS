@@ -1,0 +1,53 @@
+# El bajón del Monster (Ni Idea). Voice: Marcos v3, atempo 1.2, pauses 0.2 s, held pauses before each reveal.
+== hook | ground: dark
+Te tomas un Monster para *estudiar,*
+y dos *horas* después estás
+más *reventado* que antes.
+Y no es *casualidad,*
+es *química.*
+== presta | ground: light
+¿Cómo te va a *cansar*
+algo que te da *energía?*
+Es que no te da *energía.*
+Te la *presta.*
+== examen | ground: dark
+Imagina que llevas todo el
+día *despierto* antes del examen.
+== adenosina | ground: light
+Mientras estás *despierto,*
+tu *cerebro* va
+*acumulando* una molécula,
+la *adenosina.*
+Cuanta más hay,
+más *sueño* tienes.
+== bloqueo | ground: dark
+La *cafeína* se parece tanto a
+la *adenosina* que se sienta en
+su sitio y la *bloquea.*
+Pero la adenosina no *desaparece.*
+Se sigue *acumulando,*
+*esperando* fuera.
+== bajon | ground: light
+Cuando la *cafeína* se va,
+toda esa *adenosina* entra de golpe.
+Joder, y ahí llega el *bajón.*
+Y encima, una lata *grande* lleva unos
+*55* gramos de azúcar,
+más de lo que la OMS
+*recomienda* en todo un día.
+== truco | ground: dark
+Si te lo tomas,
+mejor por la *mañana.*
+La *cafeína* tarda unas cinco horas
+en bajar a la *mitad,*
+y por la *noche*
+te *destroza* el sueño.
+== close | ground: light
+Así que el *Monster*
+no te da *energía.*
+Te la *presta,*
+y luego te la *cobra.*
+💬 *Comenta* cuántos te tomas
+en época de *exámenes,*
+y *mándaselo* a quien vive
+a base de *latas.*

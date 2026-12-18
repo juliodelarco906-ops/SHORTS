@@ -1,0 +1,47 @@
+# Las matemáticas del Gordo (Ni Idea). Voice: Marcos v3, atempo 1.2, pauses 0.2 s, held pauses before each reveal.
+== hook | ground: dark
+El 22 de *diciembre,*
+media España juega al *Gordo.*
+Y casi todos *pierden* dinero.
+No por mala *suerte.*
+Por *matemáticas.*
+== posibilidades | ground: light
+¿Cuántas *posibilidades* tienes
+de *verdad?*
+Una entre *cien* mil.
+== decimo | ground: dark
+Imagina que *compras* un
+décimo de *veinte* euros.
+== bombo | ground: light
+En el *bombo* hay
+cien mil *números,*
+del cero al *noventa* y nueve
+mil *novecientos* noventa y nueve.
+Y solo uno es el *Gordo.*
+== anos | ground: dark
+Si *compraras* un décimo cada año,
+*tardarías* de media cien mil
+años en que te *tocara.*
+*Joder,* más que desde que
+*pintábamos* en las cuevas.
+== reparto | ground: light
+Y de cada euro
+que se *juega,*
+solo vuelven unos *setenta*
+*céntimos* en premios.
+El *resto* se lo
+queda el *Estado.*
+== hacienda | ground: dark
+Y si te toca,
+el Gordo son *cuatrocientos*
+mil euros por *décimo,*
+pero *Hacienda* se lleva su parte.
+Te *quedan* unos
+*trescientos* veintiocho mil.
+== close | ground: light
+Así que el *Gordo*
+no se gana,
+se *sueña.*
+💬 *Comenta* qué harías si te tocara,
+y *mándaselo* a quien ya
+ha *comprado* diez décimos.
